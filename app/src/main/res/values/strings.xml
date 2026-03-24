@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Geo-Tracker</string>
+    <string-array name="role_array">
+        <item>Student</item>
+        <item>Admin</item>
+    </string-array>
+
+
+</resources>
